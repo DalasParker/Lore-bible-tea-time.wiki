@@ -1,3 +1,1 @@
-Historia del server
-
-Personajes
+Renuncia abogato
